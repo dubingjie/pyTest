@@ -129,11 +129,152 @@ print(set1.union(set2))
 print(set1.intersection(set2))
 print(set1.difference(set2))
 
+# 用户与程序交互
+# 通过 input 获取到的结果是 str 类型
+# userName = input("请输入用户名：")
+# password = input("请输入密码：")
+# print("userName:", userName)
+# print("password:", password)
+# 字符串相加是拼接作用
+# print(userName + password)
+# 如果想要相加，需要强制类型转换
+# 只能转换符合整数类型的字符串
+# print(int(userName) + int(password))
 
 
+# print() 的用法
+print("aaa")
+b = "bbb"
+print(b)
+# 有一个默认的参数：end = "\n" 表示换行
+print("dr\neam")   # 会被分开
+print("dream", end="*")   # 以 * 为分隔
+print("dream")            # 输出dream*dream
 
 
+# 算数运算符
+n1 = 10
+n2 = 3
+print(n1 % n2)   # 取余，余数
+print(n1 // n2)  # 取模，商
+print(n1 ** n2)  # 幂次方
 
+# 比较运算符，得到 bool 类型的值
+print(n1 > n2)
+print(n1 < n2)
+print(n1 == n2)
+print(n1 != n2)
+print(n1 >= n2)
+print(n1 <= n2)
 
+# 赋值运算符 =  +=  -=  *=  /=  //=
+n1 += n2
+print(n1)  # 13
+n1 -= n2
+print(n1)  # 10
+n1 *= n2
+print(n1)  # 30
+n1 /= n2
+print(n1)  # 10.0
 
+# 链式赋值
+# a = b = c = d = 10   # 都是10
 
+# 交叉赋值
+n1 = 10
+n2 = 3
+print(n1)
+print(n2)
+n1, n2 = n2, n1
+print(n1)
+print(n2)
+
+# 解压赋值
+# 可以将列表、元组、集合、能够索引取值的类型中的每一个元素按照位置获取
+num_list = [1, 2, 3]
+a, b, c = num_list
+# 等价于a, b, c = [1, 2, 3]
+print(a)
+print(b)
+print(c)
+# 列表中的元素少于/多于前面的变量个数，就会报错
+# a, b, c, d = num_list
+# print(d)
+
+# 可以用 _ 来表示不需要的变量值
+a, b, _ = num_list
+print(a)
+print(b)
+
+# 逻辑运算符  and  or  not
+a = 10
+b = -10
+print(a > 0 and b < 0)
+print(a > 0 and b > 0)
+print(a > 0 or b > 0)
+print(not a < 0)
+
+# 成员运算，判断某个成员在某个成员里面  in / not in
+num_list = [1, 2, 3]
+print(1 in num_list)
+print(6 in num_list)
+print(7 not in num_list)
+
+# 身份运算  判断这个值是否是另一个值
+a = 1
+b = "1"
+print(a is b)
+print(a is not b)
+
+# == 和 is 的区别
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+print(a == b)
+print(a is b)
+print(a is c)
+
+# 单分支结构
+score = 90
+if score >= 90:
+    print("优秀")
+
+# 双分支结构
+score = 56
+if score >= 60:
+    print("及格")
+else:
+    print("不及格")
+
+# 多分支结构
+score = 78
+if score >= 90:
+    print("优秀")
+elif score >= 80:
+    print("良好")
+elif score >= 70:
+    print("一般")
+elif score >= 60:
+    print("及格")
+else:
+    print("不及格")
+
+# 登录注册练习
+# username1 = "123456"
+# password1 = "123456"
+# username2 = input("请输入用户名：")
+# password2 = input("请输入密码：")
+# if username1 == username2 and password1 == password2:
+#     print("登录成功")
+# elif username1 != username2 and password1 ==password2:
+#     print("用户名错误")
+# elif username1 == username2 and password1 != password2:
+#     print("密码错误")
+# else:
+#     print("用户名和密码都错误")
+
+# while循环
+count = 0
+while count < 5:
+    print(count)
+    count += 1
